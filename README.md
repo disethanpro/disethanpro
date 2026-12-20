@@ -4,9 +4,9 @@ I build simulations for drones and robots. I also make short films with code and
 
 我做无人机和机器人仿真，也拍照、做短片。我喜欢把藏在机器里的动作拆开，让人能在屏幕上亲手试一遍。
 
-[![一瞬 · A virtual camera and a portrait framed by indigo cloth](yishun.jpg)](https://114.215.174.173/yishun/)
+[![一瞬 · A virtual camera and a portrait framed by indigo cloth](yishun.jpg)](https://disethanpro.github.io/disethanpro/)
 
-### [一瞬 · 试拍 / Try the camera](https://114.215.174.173/yishun/)
+### [一瞬 · 试拍 / Try the camera](https://disethanpro.github.io/disethanpro/)
 
 Open **光圈特写** and drag **光圈** from **F4** to **F22**. Watch the blades close on the left and the weave of the indigo cloth come into focus on the right.
 
